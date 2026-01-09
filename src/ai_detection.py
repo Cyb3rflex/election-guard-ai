@@ -2,6 +2,8 @@ from pathlib import Path
 import pandas as pd
 from sklearn.ensemble import IsolationForest
 
+import utils.transport
+import utils.session
 def load_features(file_path):
     """Load features CSV"""
     return pd.read_csv(file_path)
